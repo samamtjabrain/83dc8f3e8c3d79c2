@@ -1,0 +1,206 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:42.98,0:00:47.69,Default,,0,0,0,,{\i1}[male narrator] {\i0}<span style="style2">When I was a child,{\i0}\N<span style="style2">the whole world was full of magic.{\i0}
+Dialogue: 0,0:00:49.23,0:00:51.44,Default,,0,0,0,,{\i1}My father was a spirit hunter,{\i0}\N<span style="style1">-[East Asian melody plays]{\i0}
+Dialogue: 0,0:00:51.52,0:00:55.27,Default,,0,0,0,,{\i1}one of the brave men who protected{\i0}\N{\i1}humanity against spirits{\i0}
+Dialogue: 0,0:00:55.35,0:00:56.64,Default,,0,0,0,,{\i1}that would harm it.{\i0}
+Dialogue: 0,0:00:56.73,0:00:58.23,Default,,0,0,0,,{\i1}When will she come?{\i0}
+Dialogue: 0,0:00:58.31,0:01:03.60,Default,,0,0,0,,{\i1}Soon, Liang. A {\i0}<span style="style2">huli jing{\i0}{\i1} cannot resist{\i0}\N{\i1}the cries of the man she's bewitched.{\i0}
+Dialogue: 0,0:01:04.81,0:01:05.85,Default,,0,0,0,,{\i1}[man groans]{\i0}
+Dialogue: 0,0:01:09.31,0:01:10.81,Default,,0,0,0,,{\i1}[man] My sweet Tsiao-Jung.{\i0}
+Dialogue: 0,0:01:11.64,0:01:13.64,Default,,0,0,0,,{\i1}[man groaning]{\i0}
+Dialogue: 0,0:01:20.69,0:01:22.65,Default,,0,0,0,,{\i1}[wind whistling]{\i0}
+Dialogue: 0,0:01:25.31,0:01:26.31,Default,,0,0,0,,{\i1}[door opens]{\i0}
+Dialogue: 0,0:01:26.89,0:01:27.85,Default,,0,0,0,,{\i1}[ominous music playing]{\i0}
+Dialogue: 0,0:01:37.56,0:01:39.69,Default,,0,0,0,,{\i1}Don't stare at her, she'll entrance you.{\i0}
+Dialogue: 0,0:01:40.73,0:01:43.61,Default,,0,0,0,,{\an8}{\i1}[moaning]{\i0}\N{\i1}Tsiao-Jung, have you come for me?{\i0}
+Dialogue: 0,0:01:49.64,0:01:51.64,Default,,0,0,0,,{\i1}[East Asian music intensifies]{\i0}
+Dialogue: 0,0:01:55.60,0:01:57.06,Default,,0,0,0,,{\i1}Hyah!{\i0}
+Dialogue: 0,0:01:58.39,0:01:59.39,Default,,0,0,0,,{\i1}[man groans]{\i0}
+Dialogue: 0,0:02:05.02,0:02:06.73,Default,,0,0,0,,{\i1}[man groans and grunts]{\i0}
+Dialogue: 0,0:02:16.52,0:02:17.56,Default,,0,0,0,,{\i1}Oof!{\i0}
+Dialogue: 0,0:02:26.85,0:02:29.56,Default,,0,0,0,,{\i1}The piss, toss it on her{\i0}\N{\i1}before she changes.{\i0}
+Dialogue: 0,0:02:38.60,0:02:41.56,Default,,0,0,0,,{\i1}[whispers] You are a {\i0}<span style="style2">very {\i0}{\i1}brave boy.{\i0}
+Dialogue: 0,0:02:44.48,0:02:45.48,Default,,0,0,0,,{\i1}Throw it! Now!{\i0}
+Dialogue: 0,0:02:58.23,0:03:00.23,Default,,0,0,0,,{\i1}[screams]{\i0}
+Dialogue: 0,0:03:01.14,0:03:02.14,Default,,0,0,0,,{\i1}[Tsiao-Jung] No!{\i0}
+Dialogue: 0,0:03:03.48,0:03:04.69,Default,,0,0,0,,{\i1}[hisses]{\i0}
+Dialogue: 0,0:03:04.85,0:03:06.85,Default,,0,0,0,,{\i1}[growls]{\i0}
+Dialogue: 0,0:03:07.48,0:03:09.02,Default,,0,0,0,,{\i1}She's trapped in this half form.{\i0}
+Dialogue: 0,0:03:09.10,0:03:10.60,Default,,0,0,0,,{\i1}[growls]{\i0}
+Dialogue: 0,0:03:13.81,0:03:16.52,Default,,0,0,0,,{\i1}-Father, I'm sorry.{\i0}\N{\i1}-[clinking]{\i0}
+Dialogue: 0,0:03:17.52,0:03:19.06,Default,,0,0,0,,{\i1}The hunt is not over, Liang.{\i0}
+Dialogue: 0,0:03:19.69,0:03:21.27,Default,,0,0,0,,{\i1}[tense East Asian music playing]{\i0}
+Dialogue: 0,0:03:27.19,0:03:28.36,Default,,0,0,0,,{\i1}[panting]{\i0}
+Dialogue: 0,0:03:37.35,0:03:38.64,Default,,0,0,0,,{\i1}[howls in pain]{\i0}
+Dialogue: 0,0:03:55.60,0:03:57.48,Default,,0,0,0,,{\i1}She's made her den here.{\i0}
+Dialogue: 0,0:03:57.81,0:03:58.81,Default,,0,0,0,,{\i1}Go round back.{\i0}
+Dialogue: 0,0:04:02.81,0:04:03.73,Default,,0,0,0,,{\i1}[rustling]{\i0}
+Dialogue: 0,0:04:04.69,0:04:07.11,Default,,0,0,0,,{\i1}-[distant animal howl]{\i0}\N{\i1}-[panting]{\i0}
+Dialogue: 0,0:04:11.39,0:04:12.52,Default,,0,0,0,,{\i1}[sniffs]{\i0}
+Dialogue: 0,0:04:17.02,0:04:19.02,Default,,0,0,0,,{\i1}[hissing growl]{\i0}
+Dialogue: 0,0:04:23.94,0:04:25.61,Default,,0,0,0,,{\i1}[hisses]{\i0}
+Dialogue: 0,0:04:26.27,0:04:27.10,Default,,0,0,0,,{\i1}[snarls]{\i0}
+Dialogue: 0,0:04:31.35,0:04:34.68,Default,,0,0,0,,{\i1}Why are you hunting us?{\i0}\N{\i1}We did nothing to you.{\i0}
+Dialogue: 0,0:04:34.85,0:04:38.68,Default,,0,0,0,,{\i1}Your mother bewitched the merchant's son.{\i0}\N{\i1}We were hired to save him.{\i0}
+Dialogue: 0,0:04:38.98,0:04:39.94,Default,,0,0,0,,{\i1}Bewitched?{\i0}
+Dialogue: 0,0:04:43.02,0:04:44.77,Default,,0,0,0,,{\i1}He's the one who wouldn't leave {\i0}<span style="style2">her {\i0}{\i1}alone.{\i0}
+Dialogue: 0,0:04:45.06,0:04:46.10,Default,,0,0,0,,{\i1}That's not true.{\i0}
+Dialogue: 0,0:04:46.81,0:04:49.35,Default,,0,0,0,,{\i1}Once a man has set his heart{\i0}\N{\i1}on a {\i0}<span style="style2">huli jing,{\i0}
+Dialogue: 0,0:04:49.56,0:04:52.02,Default,,0,0,0,,{\i1}she can hear him,{\i0}\N{\i1}no matter how far apart they are.{\i0}
+Dialogue: 0,0:04:52.94,0:04:55.19,Default,,0,0,0,,{\i1}All that moaning and crying,{\i0}
+Dialogue: 0,0:04:55.27,0:04:58.52,Default,,0,0,0,,{\i1}she has to go to him every night{\i0}\N{\i1}just to keep him quiet.{\i0}
+Dialogue: 0,0:04:58.81,0:05:02.44,Default,,0,0,0,,{\i1}No, she lures men and feeds on them{\i0}\N{\i1}for her evil magic.{\i0}
+Dialogue: 0,0:05:02.98,0:05:07.48,Default,,0,0,0,,{\i1}A man can fall in love with a {\i0}<span style="style2">huli jing{\i0}\N{\i1}just like he can with a human woman.{\i0}
+Dialogue: 0,0:05:07.64,0:05:10.02,Default,,0,0,0,,{\i1}-It's not the same!{\i0}\N{\i1}-Not the same?{\i0}
+Dialogue: 0,0:05:11.56,0:05:13.19,Default,,0,0,0,,{\i1}I saw how you looked at me.{\i0}
+Dialogue: 0,0:05:14.77,0:05:15.85,Default,,0,0,0,,{\i1}-[Tsiao-Jung] Yan!{\i0}
+Dialogue: 0,0:05:16.19,0:05:20.02,Default,,0,0,0,,{\i1}Do not speak to that human!{\i0}\N{\i1}You know how dangerous they are.{\i0}
+Dialogue: 0,0:05:32.23,0:05:35.06,Default,,0,0,0,,{\i1}[father] Liang, have you seen {\i0}\N{\i1}any sign of pups?{\i0}
+Dialogue: 0,0:05:38.39,0:05:39.97,Default,,0,0,0,,{\i1}Are you listening to me?{\i0}
+Dialogue: 0,0:05:40.06,0:05:41.56,Default,,0,0,0,,{\i1}Yes, Father, I...{\i0}
+Dialogue: 0,0:05:43.73,0:05:45.69,Default,,0,0,0,,{\i1}I've seen no sign of any pups.{\i0}
+Dialogue: 0,0:05:46.10,0:05:46.98,Default,,0,0,0,,{\i1}Fine.{\i0}
+Dialogue: 0,0:05:47.64,0:05:50.68,Default,,0,0,0,,{\i1}Let's collect the bounty{\i0}\N{\i1}for this {\i0}<span style="style2">huli jing {\i0}{\i1}head.{\i0}
+Dialogue: 0,0:06:00.23,0:06:02.81,Default,,0,0,0,,{\i1}[Liang] {\i0}<span style="style2">It was five years later{\i0}\N<span style="style2">that my father died.{\i0}
+Dialogue: 0,0:06:05.19,0:06:07.61,Default,,0,0,0,,{\i1}I laid him to rest next to my mother.{\i0}
+Dialogue: 0,0:06:08.81,0:06:10.60,Default,,0,0,0,,{\i1}I miss my father terribly...{\i0}
+Dialogue: 0,0:06:11.73,0:06:15.40,Default,,0,0,0,,{\i1}but a part of me was relieved{\i0}\N{\i1}he died when he did,{\i0}
+Dialogue: 0,0:06:15.48,0:06:18.27,Default,,0,0,0,,{\i1}before the first trains{\i0}\N{\i1}roared through the village.{\i0}
+Dialogue: 0,0:06:19.44,0:06:23.36,Default,,0,0,0,,{\i1}The world was modernizing.{\i0}\N{\i1}He would not have understood.{\i0}
+Dialogue: 0,0:06:25.19,0:06:28.57,Default,,0,0,0,,{\i1}There were many things{\i0}\N{\i1}he would not have understood.{\i0}
+Dialogue: 0,0:06:30.56,0:06:33.02,Default,,0,0,0,,{\i1}Yan never blamed me for what had happened.{\i0}
+Dialogue: 0,0:06:33.73,0:06:36.65,Default,,0,0,0,,{\i1}Sometimes, the hunter became the hunted.{\i0}
+Dialogue: 0,0:06:36.73,0:06:37.86,Default,,0,0,0,,{\i1}Hello, Yan.{\i0}
+Dialogue: 0,0:06:40.39,0:06:41.22,Default,,0,0,0,,{\i1}Thank you.{\i0}
+Dialogue: 0,0:06:42.77,0:06:43.77,Default,,0,0,0,,{\i1}How is hunting?{\i0}
+Dialogue: 0,0:06:46.19,0:06:47.73,Default,,0,0,0,,{\i1}Worse this year than last.{\i0}
+Dialogue: 0,0:06:47.81,0:06:50.98,Default,,0,0,0,,{\i1}It's getting harder and harder for me{\i0}\N{\i1}to return to my true form.{\i0}
+Dialogue: 0,0:06:51.31,0:06:53.27,Default,,0,0,0,,{\i1}Some nights, I can't do it at all.{\i0}
+Dialogue: 0,0:06:53.94,0:06:55.19,Default,,0,0,0,,{\i1}What's causing it?{\i0}
+Dialogue: 0,0:06:55.81,0:06:58.48,Default,,0,0,0,,{\i1}Iron roads{\i0}\N{\i1}and machines that breathe smoke.{\i0}
+Dialogue: 0,0:06:59.10,0:07:01.31,Default,,0,0,0,,{\i1}Magic is draining from the world{\i0}\N{\i1}and with it,{\i0}
+Dialogue: 0,0:07:01.39,0:07:04.02,Default,,0,0,0,,{\i1}we magical creatures grow ever weaker.{\i0}
+Dialogue: 0,0:07:04.73,0:07:07.44,Default,,0,0,0,,{\i1}Yan, I have to tell you something.{\i0}
+Dialogue: 0,0:07:16.64,0:07:18.27,Default,,0,0,0,,{\i1}[Liang] I'm going to leave the village.{\i0}
+Dialogue: 0,0:07:19.94,0:07:21.36,Default,,0,0,0,,{\i1}[Yan] Where will you go?{\i0}
+Dialogue: 0,0:07:22.77,0:07:23.94,Default,,0,0,0,,{\i1}I don't know yet.{\i0}
+Dialogue: 0,0:07:24.73,0:07:27.31,Default,,0,0,0,,{\i1}I just... I wanted to tell you.{\i0}
+Dialogue: 0,0:07:27.98,0:07:29.06,Default,,0,0,0,,{\i1}What will you do?{\i0}
+Dialogue: 0,0:07:31.14,0:07:32.77,Default,,0,0,0,,{\i1}Learn to survive.{\i0}
+Dialogue: 0,0:07:37.31,0:07:39.14,Default,,0,0,0,,{\i1}[upbeat orchestrated music plays]{\i0}
+Dialogue: 0,0:07:39.27,0:07:41.10,Default,,0,0,0,,{\i1}[Liang] {\i0}<span style="style2">I ended up in Hong Kong,{\i0}
+Dialogue: 0,0:07:41.52,0:07:44.23,Default,,0,0,0,,{\i1}-working the train line at Victoria Peak.{\i0}\N<span style="style1">-[train bell clangs]{\i0}
+Dialogue: 0,0:07:45.52,0:07:49.85,Default,,0,0,0,,{\i1}It was there that the English lived,{\i0}\N{\i1}our colonial masters.{\i0}
+Dialogue: 0,0:07:50.94,0:07:53.40,Default,,0,0,0,,{\i1}We could take them up to{\i0}\N{\i1}the top of that mountain,{\i0}
+Dialogue: 0,0:07:53.48,0:07:55.90,Default,,0,0,0,,{\i1}but we were forbidden to stay.{\i0}
+Dialogue: 0,0:07:56.69,0:08:01.69,Default,,0,0,0,,{\i1}After five years, I knew the grinding of{\i0}\N{\i1}the gears and the rumbling of the pistons{\i0}
+Dialogue: 0,0:08:02.19,0:08:04.32,Default,,0,0,0,,{\i1}as well as I knew my own heartbeat.{\i0}
+Dialogue: 0,0:08:07.81,0:08:09.06,Default,,0,0,0,,{\i1}[clang]{\i0}
+Dialogue: 0,0:08:09.56,0:08:13.64,Default,,0,0,0,,{\i1}Yes, very clever, Liang, for a Chinaman.{\i0}
+Dialogue: 0,0:08:13.73,0:08:15.90,Default,,0,0,0,,{\i1}Yes, sir. Thank you, sir.{\i0}
+Dialogue: 0,0:08:21.44,0:08:22.86,Default,,0,0,0,,{\i1}[men laughing]{\i0}
+Dialogue: 0,0:08:22.94,0:08:24.44,Default,,0,0,0,,{\i1}[man] Oh, come now.{\i0}
+Dialogue: 0,0:08:24.52,0:08:27.94,Default,,0,0,0,,{\i1}How can you be done for the day{\i0}\N{\i1}when there's good money to be earned?{\i0}
+Dialogue: 0,0:08:28.35,0:08:30.48,Default,,0,0,0,,{\i1}Please, I'm very tired.{\i0}
+Dialogue: 0,0:08:30.56,0:08:32.64,Default,,0,0,0,,{\i1}Oh, don't be shy now.{\i0}
+Dialogue: 0,0:08:32.73,0:08:35.52,Default,,0,0,0,,{\i1}You Chinese are goers,{\i0}\N{\i1}everyone knows that.{\i0}
+Dialogue: 0,0:08:35.60,0:08:37.48,Default,,0,0,0,,{\i1}[Liang] Hey! Leave her alone!{\i0}
+Dialogue: 0,0:08:37.89,0:08:39.81,Default,,0,0,0,,{\i1}This isn't your business, boy.{\i0}
+Dialogue: 0,0:08:41.77,0:08:43.60,Default,,0,0,0,,{\i1}I said, leave her alone.{\i0}
+Dialogue: 0,0:08:43.69,0:08:46.90,Default,,0,0,0,,{\i1}I said piss off, you fucking chink.{\i0}
+Dialogue: 0,0:08:46.98,0:08:51.86,Default,,0,0,0,,{\i1}Why don't you go find{\i0}\N{\i1}what you're looking for elsewhere?{\i0}
+Dialogue: 0,0:08:52.98,0:08:55.48,Default,,0,0,0,,{\i1}Right, yes, of course.{\i0}
+Dialogue: 0,0:08:57.98,0:08:59.98,Default,,0,0,0,,{\i1}[clock tower chimes]{\i0}
+Dialogue: 0,0:09:00.64,0:09:02.22,Default,,0,0,0,,{\i1}[Liang] How is hunting?{\i0}
+Dialogue: 0,0:09:02.69,0:09:04.98,Default,,0,0,0,,{\i1}[Yan] I'm stuck now in this human form:{\i0}
+Dialogue: 0,0:09:05.56,0:09:07.39,Default,,0,0,0,,{\i1}no claws, no sharp teeth.{\i0}
+Dialogue: 0,0:09:07.89,0:09:09.72,Default,,0,0,0,,{\i1}I can't even run very fast.{\i0}
+Dialogue: 0,0:09:10.23,0:09:11.81,Default,,0,0,0,,{\i1}All I have is my beauty.{\i0}
+Dialogue: 0,0:09:13.06,0:09:16.39,Default,,0,0,0,,{\i1}Now, I live by the very thing{\i0}\N{\i1}you accused my mother of:{\i0}
+Dialogue: 0,0:09:16.48,0:09:18.69,Default,,0,0,0,,{\i1}I bewitch men for money.{\i0}
+Dialogue: 0,0:09:20.02,0:09:21.02,Default,,0,0,0,,{\i1}And you?{\i0}
+Dialogue: 0,0:09:21.85,0:09:24.56,Default,,0,0,0,,{\i1}[Liang] I also serve our English masters.{\i0}
+Dialogue: 0,0:09:25.14,0:09:27.72,Default,,0,0,0,,{\i1}I keep their precious trains running.{\i0}
+Dialogue: 0,0:09:32.39,0:09:34.56,Default,,0,0,0,,{\i1}Are you happy keeping{\i0}\N{\i1}their engines running?{\i0}
+Dialogue: 0,0:09:35.39,0:09:36.31,Default,,0,0,0,,{\i1}Happy?{\i0}
+Dialogue: 0,0:09:36.77,0:09:39.06,Default,,0,0,0,,{\i1}I don't know, but I'm good at it.{\i0}
+Dialogue: 0,0:09:39.98,0:09:43.81,Default,,0,0,0,,{\i1}I dream of hunting in this jungle{\i0}\N{\i1}of metal and asphalt.{\i0}
+Dialogue: 0,0:09:43.89,0:09:48.97,Default,,0,0,0,,{\i1}I imagine my true form leaping from beam{\i0}\N{\i1}to ledge to terrace roof{\i0}
+Dialogue: 0,0:09:49.06,0:09:50.98,Default,,0,0,0,,{\i1}until I am at the top of this island.{\i0}
+Dialogue: 0,0:09:51.35,0:09:55.85,Default,,0,0,0,,{\i1}Until I can growl in the faces of all{\i0}\N{\i1}the men who believe they can own me.{\i0}
+Dialogue: 0,0:09:59.35,0:10:00.98,Default,,0,0,0,,{\i1}[Liang] {\i0}<span style="style2">I meant what I said to Yan.{\i0}
+Dialogue: 0,0:10:01.06,0:10:02.60,Default,,0,0,0,,{\i1}I enjoyed my work.{\i0}
+Dialogue: 0,0:10:03.14,0:10:04.81,Default,,0,0,0,,{\i1}As the years passed,{\i0}
+Dialogue: 0,0:10:04.89,0:10:06.52,Default,,0,0,0,,{\i1}I learned more and more.{\i0}
+Dialogue: 0,0:10:06.94,0:10:10.86,Default,,0,0,0,,{\i1}Technology in the city was exciting{\i0}\N{\i1}and always changing.{\i0}
+Dialogue: 0,0:10:10.94,0:10:12.94,Default,,0,0,0,,{\i1}[squeaking gears]{\i0}
+Dialogue: 0,0:10:13.52,0:10:16.65,Default,,0,0,0,,{\i1}As it changed, I changed with it.{\i0}
+Dialogue: 0,0:10:24.31,0:10:28.06,Default,,0,0,0,,{\i1}I found I understood automata{\i0}\N{\i1}even better than I understood trains.{\i0}
+Dialogue: 0,0:10:28.14,0:10:30.14,Default,,0,0,0,,{\i1}[cat purring]{\i0}
+Dialogue: 0,0:10:30.60,0:10:33.39,Default,,0,0,0,,{\i1}These machines were otherworldly...{\i0}
+Dialogue: 0,0:10:35.10,0:10:36.85,Default,,0,0,0,,{\i1}and alive.{\i0}
+Dialogue: 0,0:10:39.10,0:10:41.98,Default,,0,0,0,,{\i1}They felt akin to magic.{\i0}
+Dialogue: 0,0:10:50.64,0:10:51.89,Default,,0,0,0,,{\i1}[clattering]{\i0}
+Dialogue: 0,0:10:57.81,0:10:59.23,Default,,0,0,0,,{\i1}Stop right there!{\i0}
+Dialogue: 0,0:11:00.14,0:11:01.31,Default,,0,0,0,,{\i1}Yan?{\i0}
+Dialogue: 0,0:11:02.56,0:11:03.85,Default,,0,0,0,,{\i1}What are you doing here?{\i0}
+Dialogue: 0,0:11:06.44,0:11:07.98,Default,,0,0,0,,{\i1}I need your help.{\i0}
+Dialogue: 0,0:11:13.35,0:11:14.43,Default,,0,0,0,,{\i1}Tell me what's wrong.{\i0}
+Dialogue: 0,0:11:19.06,0:11:20.10,Default,,0,0,0,,{\i1}Look.{\i0}
+Dialogue: 0,0:11:23.64,0:11:24.56,Default,,0,0,0,,{\i1}[gasps]{\i0}
+Dialogue: 0,0:11:24.64,0:11:25.56,Default,,0,0,0,,{\i1}What happened?{\i0}
+Dialogue: 0,0:11:26.44,0:11:27.48,Default,,0,0,0,,{\i1}The Governor.{\i0}
+Dialogue: 0,0:11:27.85,0:11:29.48,Default,,0,0,0,,{\i1}For months, he had been a client,{\i0}
+Dialogue: 0,0:11:30.60,0:11:32.06,Default,,0,0,0,,{\i1}but he seemed a gentleman.{\i0}
+Dialogue: 0,0:11:32.98,0:11:34.69,Default,,0,0,0,,{\i1}He'd pay, but we never...{\i0}
+Dialogue: 0,0:11:36.14,0:11:40.10,Default,,0,0,0,,{\i1}Then, one night,{\i0}\N{\i1}he put something in my drink.{\i0}
+Dialogue: 0,0:11:49.64,0:11:51.31,Default,,0,0,0,,{\i1}[Yan shouts] No! Stop!{\i0}
+Dialogue: 0,0:11:51.89,0:11:53.89,Default,,0,0,0,,{\i1}[screams]{\i0}
+Dialogue: 0,0:11:59.48,0:12:01.48,Default,,0,0,0,,{\i1}[gears grind]{\i0}
+Dialogue: 0,0:12:08.02,0:12:12.35,Default,,0,0,0,,{\i1}The truth is{\i0}\N{\i1}he could only get hard for machines,{\i0}
+Dialogue: 0,0:12:13.73,0:12:17.94,Default,,0,0,0,,{\i1}and he wanted the ultimate machine{\i0}\N{\i1}to serve that twisted desire.{\i0}
+Dialogue: 0,0:12:22.69,0:12:24.77,Default,,0,0,0,,{\an8}{\i1}One night, I'd finally had enough.{\i0}
+Dialogue: 0,0:12:25.27,0:12:26.35,Default,,0,0,0,,{\i1}I told him no.{\i0}
+Dialogue: 0,0:12:27.14,0:12:29.97,Default,,0,0,0,,{\i1}That word coming from me,{\i0}\N{\i1}it sent him into a rage.{\i0}
+Dialogue: 0,0:12:30.06,0:12:31.69,Default,,0,0,0,,{\i1}[yells in fury]{\i0}
+Dialogue: 0,0:12:34.23,0:12:35.31,Default,,0,0,0,,{\i1}[shouts]{\i0}
+Dialogue: 0,0:12:35.77,0:12:38.31,Default,,0,0,0,,{\i1}[Yan] {\i0}<span style="style2">A terrible thing {\i0}\N<span style="style2">had been done to me.{\i0}
+Dialogue: 0,0:12:38.39,0:12:39.72,Default,,0,0,0,,{\i1}[grunts]{\i0}
+Dialogue: 0,0:12:41.19,0:12:43.65,Default,,0,0,0,,{\i1}But I could also be terrible.{\i0}
+Dialogue: 0,0:12:50.56,0:12:51.48,Default,,0,0,0,,{\i1}[screaming]{\i0}
+Dialogue: 0,0:12:54.77,0:12:57.10,Default,,0,0,0,,{\i1}We'll find some way to reverse this, Yan.{\i0}
+Dialogue: 0,0:12:57.64,0:12:59.31,Default,,0,0,0,,{\i1}It's too late for that, Liang.{\i0}
+Dialogue: 0,0:12:59.98,0:13:01.73,Default,,0,0,0,,{\i1}What I want is to hunt.{\i0}
+Dialogue: 0,0:13:01.81,0:13:04.23,Default,,0,0,0,,{\i1}Hunt the men who think they can own us.{\i0}
+Dialogue: 0,0:13:04.31,0:13:07.35,Default,,0,0,0,,{\i1}The men who perpetrate evil,{\i0}\N{\i1}but call it progress.{\i0}
+Dialogue: 0,0:13:07.85,0:13:08.98,Default,,0,0,0,,{\i1}I need you to help me.{\i0}
+Dialogue: 0,0:13:11.73,0:13:13.44,Default,,0,0,0,,{\i1}[Liang]{\i0}<span style="style2"> I told her I would do it.{\i0}
+Dialogue: 0,0:13:14.19,0:13:17.07,Default,,0,0,0,,{\i1}The old magic may have been gone{\i0}\N{\i1}from the world,{\i0}
+Dialogue: 0,0:13:17.64,0:13:22.06,Default,,0,0,0,,{\i1}but I could make a new magic{\i0}\N{\i1}from their machines.{\i0}
+Dialogue: 0,0:13:22.89,0:13:25.10,Default,,0,0,0,,{\i1}A magic we could use against them.{\i0}
+Dialogue: 0,0:13:37.69,0:13:39.69,Default,,0,0,0,,{\i1}[Yan groaning in pain]{\i0}
+Dialogue: 0,0:13:47.23,0:13:49.23,Default,,0,0,0,,{\i1}[metal grinding]{\i0}
+Dialogue: 0,0:14:06.73,0:14:07.65,Default,,0,0,0,,{\i1}[Yan] I'm ready.{\i0}
+Dialogue: 0,0:14:18.56,0:14:20.60,Default,,0,0,0,,{\i1}[shrieks]{\i0}
+Dialogue: 0,0:14:22.56,0:14:24.56,Default,,0,0,0,,{\i1}[gears click and whir]{\i0}
+Dialogue: 0,0:14:27.69,0:14:28.90,Default,,0,0,0,,{\i1}[shrieks]{\i0}
+Dialogue: 0,0:14:53.39,0:14:54.64,Default,,0,0,0,,{\i1}Good hunting, Yan.{\i0}
+Dialogue: 0,0:14:55.31,0:14:57.14,Default,,0,0,0,,{\i1}[East Asian melody plays]{\i0}
+Dialogue: 0,0:15:22.02,0:15:24.02,Default,,0,0,0,,{\i1}[panicked breathing]{\i0}
+Dialogue: 0,0:15:29.69,0:15:30.69,Default,,0,0,0,,{\i1}[gasps]{\i0}
+Dialogue: 0,0:15:36.94,0:15:38.32,Default,,0,0,0,,{\i1}No!{\i0}
+Dialogue: 0,0:15:39.23,0:15:41.06,Default,,0,0,0,,{\i1}Stop! [cries]{\i0}
+Dialogue: 0,0:15:41.14,0:15:42.27,Default,,0,0,0,,{\i1}No!{\i0}
+Dialogue: 0,0:15:47.81,0:15:48.81,Default,,0,0,0,,{\i1}[man screams]{\i0}
